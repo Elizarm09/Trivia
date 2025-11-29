@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivia Mágica</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+<div id="seleccion" class="container">
+  <h1>¡Elige tu tema!</h1>
+  <div class="temas">
+    <button data-tema="harrypotter">
+      <img src="Harry Potter.png" alt="Harry Potter">
+      <span>Harry Potter</span>
+    </button>
+    <button data-tema="general">
+      <img src="Cultura General.png" alt="Cultura General">
+      <span>Cultura General</span>
+    </button>
+  </div>
+</div>
+
+<div id="juego" class="container hidden">
+  <header>
+    <div class="puntos">Coin<span id="puntos">🪙0</span></div>
+    <h2 id="titulo-tema">TRIVIA</h2>
+    <div class="progreso"><span id="actual">1</span>/<span id="total">10</span></div>
+    <div class="reloj" id="timer">20</div>
+  </header>
+
+  <div class="pregunta-cont">
+    <div class="pregunta" id="pregunta">Cargando...</div>
+  </div>
+
+  <div class="opciones">
+    <button class="opcion" id="op0"></button>
+    <button class="opcion" id="op1"></button>
+    <button class="opcion" id="op2"></button>
+    <button class="opcion" id="op3"></button>
+  </div>
+
+  <div class="ayudas">
+    <button id="bomba" class="ayuda">💣Bomb 200</button>
+    <button id="doble" class="ayuda">🔄Double Chance 100</button>
+    <button id="hallar" class="ayuda">🔎Find Answer 500</button>
+  </div>
+</div>
+
+<div id="final" class="container hidden">
+  <div class="resultado">
+    <h1>¡Juego terminado!</h1>
+    <div class="trofeo">🏆</div> <!-- Trofeo grande y bonito -->
+    <p>Acertaste <strong id="correctas-final">0</strong> de <strong id="total-final">10</strong></p>
+    <p>Puntos totales: <strong id="puntos-final">0</strong></p>
+    <div id="falladas" style="margin:30px 0;"></div>
+    <button class="reiniciar" onclick="location.reload()">Jugar de nuevo</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
